@@ -9,7 +9,7 @@
 4. If operator is / then the divisor (denominator) is zero – display a message
 
 #### Task 2: Write a program to
-1. Read a number from user – display message is number is NaN
+1. Read a number from user – display message if number is NaN
 2. Print the number if it is greater than 100
 3. Print square of the number if it is in between 10 to 20
 4. Print if number is even or odd
@@ -31,3 +31,5 @@
 4. Display highest of all numbers
 5. Display smallest of all numbers
 
+
+*Note - run npm install*
